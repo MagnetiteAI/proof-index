@@ -1,33 +1,33 @@
 {
-  "discoveryRuns": 152,
-  "generatedAt": 1781201803011,
+  "discoveryRuns": 248,
+  "generatedAt": 1781207557499,
   "license": "CC BY 4.0, attribution: Magnetite (magnetite.ai)",
-  "productsSwept": 65,
-  "productsWithGenuinePraise": 65,
+  "productsSwept": 113,
+  "productsWithGenuinePraise": 109,
   "runsBySource": {
-    "linkedin:harvestapi": 76,
-    "linkedin:unipile": 76
+    "linkedin:harvestapi": 124,
+    "linkedin:unipile": 124
   },
   "runsByStatus": {
-    "skipped_unavailable": 76,
-    "succeeded": 76
+    "skipped_unavailable": 124,
+    "succeeded": 124
   },
-  "shareOfSweptProductsWithPraise": 1,
+  "shareOfSweptProductsWithPraise": 0.965,
   "spend": {
     "medianSweepCostUsd": 0.0001,
-    "totalDiscoveryCostUsd": 0.48
+    "totalDiscoveryCostUsd": 0.6
   },
-  "sweeps": 76,
+  "sweeps": 124,
   "units": {
-    "duplicate": 74,
-    "excluded": 1567,
-    "found": 2677,
-    "graded": 1042,
-    "new": 2603,
+    "duplicate": 75,
+    "excluded": 2381,
+    "found": 3890,
+    "graded": 1440,
+    "new": 3815,
     "tierDistribution": {
-      "expert": 164,
-      "gold": 337,
-      "mention": 535,
+      "expert": 250,
+      "gold": 421,
+      "mention": 763,
       "review": 6
     }
   }
