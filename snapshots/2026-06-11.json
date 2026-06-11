@@ -1,0 +1,34 @@
+{
+  "discoveryRuns": 152,
+  "generatedAt": 1781201803011,
+  "license": "CC BY 4.0, attribution: Magnetite (magnetite.ai)",
+  "productsSwept": 65,
+  "productsWithGenuinePraise": 65,
+  "runsBySource": {
+    "linkedin:harvestapi": 76,
+    "linkedin:unipile": 76
+  },
+  "runsByStatus": {
+    "skipped_unavailable": 76,
+    "succeeded": 76
+  },
+  "shareOfSweptProductsWithPraise": 1,
+  "spend": {
+    "medianSweepCostUsd": 0.0001,
+    "totalDiscoveryCostUsd": 0.48
+  },
+  "sweeps": 76,
+  "units": {
+    "duplicate": 74,
+    "excluded": 1567,
+    "found": 2677,
+    "graded": 1042,
+    "new": 2603,
+    "tierDistribution": {
+      "expert": 164,
+      "gold": 337,
+      "mention": 535,
+      "review": 6
+    }
+  }
+}
